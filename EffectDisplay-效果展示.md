@@ -37,7 +37,8 @@ Welcome to the SJTU-SE2321-Web-Application-Development wiki!
 *** 
 ![image](https://user-images.githubusercontent.com/84625273/178106068-291ed309-1a41-4987-ba85-64d2fb3eee62.png)
 
-
+### 评分纪念
+![image](https://user-images.githubusercontent.com/84625273/178106129-b7063588-13da-4a06-ba80-a8e36d4bd1bd.png)
 
 
 
